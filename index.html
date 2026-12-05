@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1120">
+    <meta name="description" content="Profil dan portofolio Maknum Munib, Front-End Developer yang membangun pengalaman web modern dan responsif.">
+    <title>Maknum Munib | Front-End Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <a class="logo" href="#home" aria-label="Maknum Munib, ke halaman home">MaknumDev<span>.</span></a>
+        <nav class="navbar" id="navbar" aria-label="Navigasi utama">
+            <a class="nav-link active" href="#home">Home</a>
+            <a class="nav-link" href="#keahlian">Keahlian</a>
+            <a class="nav-link" href="#skill">Skill</a>
+            <a class="nav-link" href="#portfolio">Portofolio</a>
+            <a class="nav-link" href="#project">Project</a>
+            <a class="nav-link" href="#kontak">Kontak</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="theme-btn" id="theme-toggle" type="button" aria-label="Ganti tema">
+                <i class="bx bx-sun" id="theme-icon" aria-hidden="true"></i>
+            </button>
+            <button class="menu-btn" id="menu-icon" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navbar">
+                <i class="bx bx-menu" aria-hidden="true"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="home section" id="home">
+            <div class="home-content reveal">
+                <p class="eyebrow"><span class="status-dot"></span> TERBUKA UNTUK PELUANG BARU</p>
+                <p class="intro-line">Halo, saya</p>
+                <h1 class="name-heading" aria-label="Maknum Munib">
+                    <span class="name-letter" aria-hidden="true" style="--letter-index: 0">M</span><span class="name-letter" aria-hidden="true" style="--letter-index: 1">a</span><span class="name-letter" aria-hidden="true" style="--letter-index: 2">k</span><span class="name-letter" aria-hidden="true" style="--letter-index: 3">n</span><span class="name-letter" aria-hidden="true" style="--letter-index: 4">u</span><span class="name-letter" aria-hidden="true" style="--letter-index: 5">m</span><span class="name-gap" aria-hidden="true"></span><span class="name-letter accent-letter" aria-hidden="true" style="--letter-index: 6">M</span><span class="name-letter accent-letter" aria-hidden="true" style="--letter-index: 7">u</span><span class="name-letter accent-letter" aria-hidden="true" style="--letter-index: 8">n</span><span class="name-letter accent-letter" aria-hidden="true" style="--letter-index: 9">i</span><span class="name-letter accent-letter" aria-hidden="true" style="--letter-index: 10">b</span>
+                </h1>
+                <h2 class="role-line">Saya seorang <span class="typing-text" aria-live="polite"></span></h2>
+                <p class="hero-description">Saya merancang dan membangun pengalaman digital yang cepat, intuitif, dan nyaman digunakan — dari ide pertama hingga siap diakses di berbagai perangkat.</p>
+                <div class="social-media" aria-label="Tautan sosial">
+                    <a href="mailto:maknum.munib@example.com" aria-label="Kirim email ke Maknum"><i class="bx bx-envelope"></i></a>
+                    <a href="#portfolio" aria-label="Lihat portofolio"><i class="bx bx-briefcase-alt-2"></i></a>
+                    <a href="#kontak" aria-label="Hubungi Maknum"><i class="bx bx-message-rounded-dots"></i></a>
+                </div>
+                <div class="btn-group">
+                    <a class="btn btn-primary" id="download-cv" href="#download-cv"><i class="bx bx-download"></i> Unduh CV PDF</a>
+                    <a class="btn btn-secondary" href="#portfolio">Lihat portofolio <i class="bx bx-right-arrow-alt"></i></a>
+                </div>
+                <p class="template-note">Sesuaikan email dan tautan kontak dengan informasi Anda sebelum dipublikasikan.</p>
+            </div>
+            <div class="home-img reveal">
+                <div class="image-orbit orbit-one"></div>
+                <div class="image-orbit orbit-two"></div>
+                <div class="img-box">
+                    <img src="assets/image/jaga.jpg" alt="Foto profil Maknum Munib" fetchpriority="high">
+                </div>
+                <div class="floating-card"><i class="bx bx-code-alt"></i><span>Crafting for the web</span></div>
+                <span class="hero-spark spark-one">✳</span>
+                <span class="hero-spark spark-two">✦</span>
+            </div>
+            <a class="scroll-cue" href="#keahlian"><span></span> Gulir untuk mengenal saya</a>
+        </section>
+
+        <section class="about section" id="keahlian">
+            <div class="section-heading reveal">
+                <p class="eyebrow">SEDIKIT TENTANG SAYA</p>
+                <h2 class="heading">Membangun web dengan <span>tujuan.</span></h2>
+                <p class="section-intro">Perpaduan antara desain yang rapi dan kode yang solid untuk menghadirkan produk digital yang berguna.</p>
+            </div>
+            <div class="about-container">
+                <div class="about-text reveal">
+                    <span class="section-index">01 / PROFIL</span>
+                    <h3>Developer yang peduli pada detail dan pengalaman pengguna.</h3>
+                    <p>Saya adalah Front-End Developer yang menikmati proses mengubah ide menjadi antarmuka web yang fungsional. Saya fokus pada tampilan responsif, aksesibilitas, dan pengalaman yang terasa sederhana bagi pengguna.</p>
+                    <p>Saya senang belajar teknologi baru, berkolaborasi dengan tim, dan menyelesaikan tantangan dengan pendekatan yang praktis.</p>
+                    <a class="text-link" href="#kontak">Mari berkolaborasi <i class="bx bx-right-arrow-alt"></i></a>
+                </div>
+                <div class="about-stats reveal">
+                    <article class="stat-box"><span class="stat-number">01</span><h4>Desain responsif</h4><p>Nyaman di desktop maupun mobile.</p></article>
+                    <article class="stat-box"><span class="stat-number">02</span><h4>Kode terstruktur</h4><p>Mudah dirawat dan dikembangkan.</p></article>
+                    <article class="stat-box"><span class="stat-number">03</span><h4>Fokus pengguna</h4><p>Fungsionalitas yang terasa intuitif.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills section" id="skill">
+            <div class="section-heading reveal">
+                <p class="eyebrow">YANG SAYA KERJAKAN</p>
+                <h2 class="heading">Skill & <span>keahlian teknis.</span></h2>
+                <p class="section-intro">Perangkat dan kemampuan yang saya gunakan untuk membawa sebuah ide ke layar.</p>
+            </div>
+            <div class="skills-container">
+                <article class="skill-card reveal"><span class="skill-icon"><i class="bx bxl-html5"></i></span><h3>HTML & CSS</h3><p>Struktur semantik, layout modern, dan tampilan responsif.</p><div class="skill-meter"><span style="--skill-level: 92%"></span></div><small>Advanced</small></article>
+                <article class="skill-card reveal"><span class="skill-icon"><i class="bx bxl-javascript"></i></span><h3>JavaScript</h3><p>Interaksi yang dinamis dengan JavaScript modern.</p><div class="skill-meter"><span style="--skill-level: 82%"></span></div><small>Proficient</small></article>
+                <article class="skill-card reveal"><span class="skill-icon"><i class="bx bxl-react"></i></span><h3>React</h3><p>Komponen antarmuka yang modular dan mudah dipakai ulang.</p><div class="skill-meter"><span style="--skill-level: 76%"></span></div><small>Proficient</small></article>
+                <article class="skill-card reveal"><span class="skill-icon"><i class="bx bx-devices"></i></span><h3>UI & Responsif</h3><p>Menerjemahkan desain menjadi pengalaman lintas perangkat.</p><div class="skill-meter"><span style="--skill-level: 88%"></span></div><small>Advanced</small></article>
+                <article class="skill-card reveal"><span class="skill-icon"><i class="bx bxl-git"></i></span><h3>Git & GitHub</h3><p>Version control dan kolaborasi kode yang teratur.</p><div class="skill-meter"><span style="--skill-level: 72%"></span></div><small>Proficient</small></article>
+                <article class="skill-card reveal"><span class="skill-icon"><i class="bx bx-bulb"></i></span><h3>Problem Solving</h3><p>Mengurai masalah dan mencari solusi yang efektif.</p><div class="skill-meter"><span style="--skill-level: 84%"></span></div><small>Proficient</small></article>
+            </div>
+        </section>
+
+        <section class="portfolio section" id="portfolio">
+            <div class="section-heading reveal">
+                <p class="eyebrow">KARYA PILIHAN</p>
+                <h2 class="heading">Portofolio <span>terbaru.</span></h2>
+                <p class="section-intro">Beberapa contoh konsep proyek yang menggambarkan pendekatan dan kemampuan saya.</p>
+            </div>
+            <div class="portfolio-filters reveal" role="group" aria-label="Filter portofolio">
+                <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Semua</button>
+                <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web</button>
+                <button class="filter-btn" type="button" data-filter="ui" aria-pressed="false">UI / UX</button>
+            </div>
+            <div class="portfolio-container">
+                <article class="portfolio-card reveal" data-category="web">
+                    <div class="portfolio-banner banner-1"><i class="bx bx-bar-chart-square"></i><span class="project-number">01</span></div>
+                    <div class="portfolio-info"><p class="card-label">DASHBOARD · WEB</p><h3>Analytics Dashboard</h3><p>Konsep dashboard analitik dengan ringkasan metrik dan visualisasi data yang mudah dipindai.</p><div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="project-link" href="#kontak">Diskusikan proyek <i class="bx bx-right-arrow-alt"></i></a></div>
+                </article>
+                <article class="portfolio-card reveal" data-category="ui">
+                    <div class="portfolio-banner banner-2"><i class="bx bx-mobile-alt"></i><span class="project-number">02</span></div>
+                    <div class="portfolio-info"><p class="card-label">UI / UX · MOBILE</p><h3>BelajarYuk App</h3><p>Konsep aplikasi belajar dengan navigasi sederhana, kartu materi, dan progres belajar.</p><div class="tech-tags"><span>UI Design</span><span>Responsive</span><span>Prototype</span></div><a class="project-link" href="#kontak">Diskusikan proyek <i class="bx bx-right-arrow-alt"></i></a></div>
+                </article>
+                <article class="portfolio-card reveal" data-category="web">
+                    <div class="portfolio-banner banner-3"><i class="bx bx-store-alt"></i><span class="project-number">03</span></div>
+                    <div class="portfolio-info"><p class="card-label">E-COMMERCE · WEB</p><h3>Ruang Lokal Store</h3><p>Konsep toko online dengan katalog produk yang bersih dan alur belanja yang jelas.</p><div class="tech-tags"><span>React</span><span>CSS</span><span>UX</span></div><a class="project-link" href="#kontak">Diskusikan proyek <i class="bx bx-right-arrow-alt"></i></a></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="projects section" id="project">
+            <div class="section-heading reveal">
+                <p class="eyebrow">PROSES KREATIF</p>
+                <h2 class="heading">Dari ide menjadi <span>solusi.</span></h2>
+                <p class="section-intro">Alur kerja yang terarah membantu menjaga kualitas dari awal sampai akhir.</p>
+            </div>
+            <div class="project-steps">
+                <article class="project-step reveal"><span class="step-number">01</span><div><h3>Memahami kebutuhan</h3><p>Mengenali tujuan, pengguna, dan tantangan yang ingin diselesaikan.</p></div><i class="bx bx-search-alt"></i></article>
+                <article class="project-step reveal"><span class="step-number">02</span><div><h3>Merancang pengalaman</h3><p>Menyusun struktur dan tampilan yang jelas, konsisten, dan mudah dipahami.</p></div><i class="bx bx-pencil"></i></article>
+                <article class="project-step reveal"><span class="step-number">03</span><div><h3>Membangun & menguji</h3><p>Mengimplementasikan antarmuka, mengecek responsivitas, lalu menyempurnakannya.</p></div><i class="bx bx-code-alt"></i></article>
+            </div>
+        </section>
+
+        <section class="contact section" id="kontak">
+            <div class="section-heading reveal">
+                <p class="eyebrow">PUNYA IDE MENARIK?</p>
+                <h2 class="heading">Mari buat sesuatu <span>bersama.</span></h2>
+                <p class="section-intro">Ceritakan kebutuhan atau rencana proyek Anda. Saya akan senang mendengar kabarnya.</p>
+            </div>
+            <div class="contact-layout">
+                <div class="contact-aside reveal">
+                    <span class="section-index">TERHUBUNG</span>
+                    <h3>Mulai percakapan.</h3>
+                    <p>Isi formulir ini untuk menyiapkan pesan melalui aplikasi email Anda.</p>
+                    <a href="mailto:maknum.munib@Gmail.com" class="contact-email"><i class="bx bx-envelope"></i> maknum.munib@gmail.com</a>
+                    <a href="https://wa.me/6283863682394?text=Halo%20Maknum%2C%20saya%20ingin%20berdiskusi%20tentang%20proyek." class="contact-whatsapp" target="_blank" rel="noopener noreferrer"><i class="bx bxl-whatsapp"></i> Hubungi via WhatsApp</a>
+                </div>
+                <form class="contact-form reveal" id="contact-form">
+                    <div class="input-box">
+                        <label for="sender-name">Nama</label>
+                        <input type="text" id="sender-name" name="name" placeholder="Nama Anda" autocomplete="name" required>
+                    </div>
+                    <div class="input-box">
+                        <label for="sender-email">Email</label>
+                        <input type="email" id="sender-email" name="email" placeholder="nama@email.com" autocomplete="email" required>
+                    </div>
+                    <div class="input-box">
+                        <label for="sender-message">Pesan</label>
+                        <textarea id="sender-message" name="message" rows="5" placeholder="Ceritakan sedikit tentang ide Anda..." required></textarea>
+                    </div>
+                    <button class="btn btn-primary" type="submit">Siapkan email <i class="bx bx-send"></i></button>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="logo" href="#home">maknum<span>.</span></a>
+        <p>© <span id="current-year"></span> Maknum Munib@2026</p>
+        <a class="scroll-top" href="#home" aria-label="Kembali ke atas"><i class="bx bx-up-arrow-alt"></i></a>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
